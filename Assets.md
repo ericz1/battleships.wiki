@@ -1,8 +1,8 @@
-Assets Required
+# Assets Required
 
-Images  
+## **Images  **
 
-	Ships
+	### Ships
 		Submarine
 		Frigate
 		Destroyer
@@ -10,7 +10,7 @@ Images
 		Battleship
 		Carrier
 		
-	Weapons
+	### Weapons
 		Cannon
 		Torpedo
 		Depth Charge
@@ -21,7 +21,7 @@ Images
 		Depth Charge Ammunition
 		Missile Ammunition
 		
-	Other
+	### Other
 		Cross-hair
 		Fire Button
 		Miss Icon
@@ -30,8 +30,9 @@ Images
 		Background
 		
 		
-Audio Files
-	Ships
+## Audio Files
+
+	### Ships
 		Submarine Placed 
 		Frigate Placed 
 		Destroyer Placed 
@@ -53,7 +54,7 @@ Audio Files
 		Battleship Destroyed 
 		Carrier Destroyed 
 		
-	Weapons
+	### Weapons
 		Cannon Fired
 		Torpedo Fired
 		Depth Charge Fired
@@ -69,10 +70,10 @@ Audio Files
 		Depth Charge Miss
 		Missile Miss
 		
-	Other
+	### Other
 		Burning Wreckage
 		
-	Music
+	### Music
 		Title Screen
 		Main Menu
 		Loading Screen
