@@ -30,15 +30,13 @@
 
 ## Guns
 
-Cannons
+* Cannons - 
 
-Torpedos
+* Torpedos - 
 
-Depth charges
+* Depth charges - 
 
-Missiles
-
-Levels
+* Missiles -  
 
 ## Ships
 * Carrier - Carriers use up 8 squares
