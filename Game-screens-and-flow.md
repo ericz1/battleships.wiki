@@ -1,5 +1,7 @@
 # Title screen
-http://www.mobygames.com/images/shots/l/270973-battleship-nes-screenshot-title-screen.png
+[[
+Images/270973-battleship-nes-screenshot-title-screen[1].png]]
+
 
 #The Battle begins
 After the battle announcement screen appears, the you will be able to start placing the ships on the board
