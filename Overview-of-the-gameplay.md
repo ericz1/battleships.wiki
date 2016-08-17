@@ -1,1 +1,2 @@
-fgfdsgfdsgfdg
+The Battleships video game (1993) is designed as a two player game, where a player can oppose another player or a computer player. The object of the game is to sink the opponent's fleet, before the other player sinks his/hers. There are 8 levels in the game, which have 5 levels each.
+There are many weapons the players can use to destroy their opponent's ships, these include cannons, torpedoes, depth charges, and missiles. However, these weapons are slowly released after a player wins a battle, which makes the game more interesting.
