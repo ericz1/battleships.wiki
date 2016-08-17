@@ -28,7 +28,30 @@
 
 * Players will take turns taking shots regardless if the shot was a hit or a miss.
 
+## Guns
 
+Cannons
+
+Torpedos
+
+Depth charges
+
+Missiles
+
+Levels
+
+## Ships
+* Carrier - Carriers use up 8 squares
+* Battleship - Battleships use up 5 squares
+* Cruiser - Cruisers use up 4 squares
+* Destroyer - Destroyers use up 3 squares
+* Frigate - Frigates use up 2 squares
+* Submarine - Submarines use up 1 square
+
+   
+   
+    
+    
 
 
 
