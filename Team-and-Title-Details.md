@@ -2,8 +2,8 @@
 # Battleship
  
 Group 06 
-Brittany – 974178X 
+Brittany – 974178X  
 Thao – 414581X  
-Eric- 101154571
-Michael Ternovsky – 4971467 
+Eric- 101154571  
+Michael Ternovsky – 4971467  
 
