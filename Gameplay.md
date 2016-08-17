@@ -28,10 +28,27 @@
 
 * Players will take turns taking shots regardless if the shot was a hit or a miss.
 
+## Guns
 
+* Cannons - Cannons are the standard weapon for a player. 
 
+* Torpedoes - Torpedoes are more powerful and explosive compared to the cannon but is much slower
 
+* Depth charges - Depth charges are the only weapons that can be used against submarines and underwater mines. The player must choose a depth to detonate.
 
+* Missiles - Missiles are the most powerful weapon in the game and are limited to 2 per ship. One hit can sink a whole ship.
+
+## Levels
+* This game has eight levels
+
+## Ships
+* Carrier - Carriers use up 8 squares
+* Battleship - Battleships use up 5 squares
+* Cruiser - Cruisers use up 4 squares
+* Destroyer - Destroyers use up 3 squares
+* Frigate - Frigates use up 2 squares
+* Submarine - Submarines use up 1 square
+ 
 
 
  

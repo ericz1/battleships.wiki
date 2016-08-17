@@ -1,6 +1,9 @@
 # Title screen
+<<<<<<< HEAD
 [[
 Images/270973-battleship-nes-screenshot-title-screen[1].png]]
+=======
+>>>>>>> 79f9e0a74c7f77f3abc8ff6b3426f40d77a2ad74
 
 
 #The Battle begins
