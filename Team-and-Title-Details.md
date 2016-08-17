@@ -2,6 +2,7 @@
 # Battleship
  
 Group 06 
+
 Brittany – 974178X  
 Thao – 414581X  
 Eric- 101154571  
