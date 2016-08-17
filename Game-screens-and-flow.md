@@ -1,5 +1,5 @@
 # Title screen
-[[Images/270973-battleship-nes-screenshot-title-screen[1].png]]
+[Images/270973-battleship-nes-screenshot-title-screen[1].png]
 
 #The Battle begins
 After the battle announcement screen appears, the you will be able to start placing the ships on the board
