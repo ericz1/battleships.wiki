@@ -1,6 +1,6 @@
 # Assets Required
 
-## **Images  **
+## Images
 
 	### Ships
 		Submarine
