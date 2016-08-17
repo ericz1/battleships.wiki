@@ -1,3 +1,5 @@
+# Gameplay rules
+
 * Before the game is started, each players get to secretly arrange their ships on their grid.
 
 * Ships can not be arranged diagonally. They can only be arranged either vertically or horizontally.
