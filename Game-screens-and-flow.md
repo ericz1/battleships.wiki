@@ -3,7 +3,8 @@
 
 
 #The Battle begins
-After the battle announcement screen appears, the you will be able to start placing the ships on the board
+After the battle announcement screen appears, the you will be able to start placing the ships on the board:
+
 ![screenshot of game](http://www.mobygames.com/images/shots/l/270974-battleship-nes-screenshot-the-battle-begins.png)
 ![screenshot of game](http://www.mobygames.com/images/shots/l/270975-battleship-nes-screenshot-placing-the-ships-on-the-board.png)
 
