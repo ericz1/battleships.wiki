@@ -1,0 +1,1 @@
+List of functional issues discovered and documented as wiki page
