@@ -1,0 +1,1 @@
+Here is a list of code missing from wiki
