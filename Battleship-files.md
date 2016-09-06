@@ -103,9 +103,22 @@ List of all files with descriptions, on wiki
 
 * FileDialog.txt - Load bitmaps for the panel
 
-## BATTLESHIPS MAIN FOLDER
+## RESOURCES MAIN FOLDER
 
 * highscores.txt - text file that stores high score names
 * SwinGame.icns
 * SwinGame.ico
+
+## LIB FOLDER
+
+* Holds the SwinGames library files
+
+## BATTLESHIPS MAIN FOLDER
+
+* build.sh - This filwee builds the program
+* clean.sh - 
+* contributors.txt
+* out.log
+* README.md
+* run.sh - This file runs the program
 
