@@ -36,7 +36,7 @@ List of all files with descriptions, on wiki
 
 * error.wav - This is an error audio file
 * hit.wav - This is audio for a hit
-* horrordrone.mp3 - This is audio for the horrordrone
+* horrordrone.mp3 - This is background music audio
 * lose.wav - This is audio for when you lose
 * sink.wav - This is audio for when a ship sinks
 * SwinGameStart.ogg - This is the Swingame startup audio ogg file
