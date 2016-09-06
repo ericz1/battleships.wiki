@@ -44,4 +44,68 @@ List of all files with descriptions, on wiki
 * watershot.wav - This is audio for a watershot
 * winner.wav - This audio for when you win
 
+## IMAGES
+
+* deploy.jpg
+* deploy_button_hl.png
+* deploy_dir_button_horiz.png
+* deploy_dir_button_vert.png
+* deploy_play_button.png
+* deploy_randomize_button.png
+* discover.jpg
+* explosion.png
+* fdFile.png
+* fdFolder.png
+* FileDialog_Active.png
+* FileDialog_Background.png
+* FileDialog_Inactive.png
+* FileDialog_Scroll.png
+* FileDialog_ScrollSmall.png
+* filenames.txt
+* loader_empty.png
+* loader_full.png
+* main_page.jpg
+* ship_deploy_horiz_1.png
+* ship_deploy_horiz_2.png
+* ship_deploy_horiz_3.png
+* ship_deploy_horiz_4.png
+* ship_deploy_horiz_5.png
+* ship_deploy_vert_1.png
+* ship_deploy_vert_2.png
+* ship_deploy_vert_3.png
+* ship_deploy_vert_4.png
+* ship_deploy_vert_5.png
+* splash.png
+* SplashBack.png
+* Swinburne.jpg
+* SwinGameAni.jpg
+* SwinGameAni.png
+
+## FONTS
+
+* arial.ttf
+* cour.ttf
+* ffaccess.ttf
+* filenames.txt
+* maven_pro_regular.ttf
+
+## BUNDLES
+
+* FileDialog.txt - 32x32 images for files and folders
+* splash.txt - This loads all of the resourced used by the splash screen
+
+## ANIMATIONS
+
+* splash.txt - This animation file contains the splash and explosion animation
+* startup.txt - This animation file contains the SwinGame splash screen
+
+## PANELS
+
+* FileDialog.txt - Load bitmaps for the panel
+
+## BATTLESHIPS MAIN FOLDER
+
+* highscores.txt - text file that stores high score names
+* SwinGame.icns
+* SwinGame.ico
 
