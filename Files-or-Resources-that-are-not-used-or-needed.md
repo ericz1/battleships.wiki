@@ -1,3 +1,5 @@
-List of any files not being used (if any)
 
-* maven_pro_regular.ttf - Possible that file is not used
+#List of files and/or resources not being used
+
+* maven_pro_regular.ttf
+*
