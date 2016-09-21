@@ -3,14 +3,5 @@
 
 Font files:
 * maven_pro_regular.ttf
-* ffaccess
 
-Sound files:
-* error
-* hit
-* horrordrone
-* lose
-* sink
-* SwinGameStart
-* watershot
-* winner
+All other files are being used for the Battleships game.
