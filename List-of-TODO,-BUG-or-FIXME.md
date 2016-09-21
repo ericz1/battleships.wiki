@@ -42,3 +42,6 @@ List of all TODO, BUG or FIXME
 **GameResources.vb **
 
 1. NewSound("Siren", "siren.wav") - There is no siren.wav in the resources folder
+2. When placing ships, the ships do not go where your cursor is.
+3. When choosing difficulty, it always defaults to medium.
+4. The ship rotate buttons do not properly rotate. 
