@@ -45,3 +45,4 @@ List of all TODO, BUG or FIXME
 2. When placing ships, the ships do not go where your cursor is.
 3. When choosing difficulty, it always defaults to medium.
 4. The ship rotate buttons do not properly rotate. 
+5. WHen you fire a square that already has been hit, it increments a score when it shouldn't
