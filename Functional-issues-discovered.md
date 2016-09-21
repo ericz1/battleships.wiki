@@ -4,3 +4,4 @@ List of functional issues discovered and documented as wiki page
 2. No clear way to back out of highscores screen
 3. Deployment grid lacks coordinates, even though the error messages show coordinates
 4. Ship orientation buttons do not work
+5. Level of difficulty always defaults to medium
