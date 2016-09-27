@@ -43,6 +43,6 @@ List of all TODO, BUG or FIXME
 
 1. NewSound("Siren", "siren.wav") - There is no siren.wav in the resources folder
 2. When placing ships, the ships do not go where your cursor is.
-3. AI defaults to Hard difficulty.
+3. AI option doesn't choose Easy and defaults to Hard difficulty.
 4. The ship rotate buttons do not properly rotate. 
 5. WHen you fire a square that already has been hit, it increments a score when it shouldn't
