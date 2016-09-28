@@ -146,4 +146,154 @@
 		`UtilityFunctions.DrawAnimationSequence();`
 	`}`
 
+## GameLogic.cs
+
+
+        SwinGame.PlayMusic(GameMusic("Background"))
+
+        SwinGame.StopMusic()
+
+## HighScoreController.cs
+
+    private const int NAME_WIDTH = 3;
+    
+    private const int SCORES_LEFT = 490;
+
+...
+
+private static void LoadScores() {
+        string filename;
+        filename = SwinGame.PathToResource("highscores.txt");
+        StreamReader input;
+        input = new StreamReader(filename);
+
+..
+
+        int i;
+        for (i = 1; (i <= numScores); i++) {
+            Score s;
+            string line;
+            line = input.ReadLine();
+            s.Name = line.Substring(0, NAME_WIDTH);
+            s.Value = Convert.ToInt32(line.Substring(NAME_WIDTH));
+            _Scores.Add(s);
+        }
+
+... 
+
+            s.Name = SwinGame.TextReadAsASCII();
+            if ((s.Name.Length < 3)) {
+                s.Name = (s.Name + new string(((char)(" ")), (3 - s.Name.Length)));
+            }
+            
+            _Scores.RemoveAt((_Scores.Count - 1));
+            _Scores.Add(s);
+            _Scores.Sort();
+            EndCurrentState();
+        }
+
+## UtilityFunction.cs
+
+ public static void AddExplosion(int row, int col) {
+        UtilityFunctions.AddAnimation(row, col, "Splash");
+    }
+
+public static void AddExplosion(int row, int col) {
+        UtilityFunctions.AddAnimation(row, col, "Splash");
+    }
+    
+    public static void AddSplash(int row, int col) {
+        UtilityFunctions.AddAnimation(row, col, "Splash");
+    }
+    
+    private List<Sprite> _Animations = new List<Sprite>();
+    
+    private static void AddAnimation(int row, int col, string image) {
+        Sprite s;
+        Bitmap imgObj;
+        imgObj = GameImage(image);
+        imgObj.SetCellDetails(40, 40, 3, 3, 7);
+        AnimationScript animation;
+        animation = SwinGame.LoadAnimationScript("splash.txt");
+        s = SwinGame.CreateSprite(imgObj, animation);
+        s.X = (FIELD_LEFT 
+                    + (col 
+                    * (CELL_WIDTH + CELL_GAP)));
+        s.Y = (FIELD_TOP 
+                    + (row 
+                    * (CELL_HEIGHT + CELL_GAP)));
+        s.StartAnimation("splash");
+        _Animations.Add(s);
+    }
+    
+    public static void UpdateAnimations() {
+        List<Sprite> ended = new List<Sprite>();
+        foreach (Sprite s in _Animations) {
+            SwinGame.UpdateSprite(s);
+            if (s.animationHasEnded) {
+                ended.Add(s);
+            }
+            
+        }
+        
+        foreach (Sprite s in ended) {
+            _Animations.Remove(s);
+            SwinGame.FreeSprite(s);
+        }
+        
+    }
+    
+    public static void DrawAnimations() {
+        foreach (Sprite s in _Animations) {
+            SwinGame.DrawSprite(s);
+        }
+        
+    }
+    
+    public static void DrawAnimationSequence() {
+        int i;
+        for (i = 1; (i 
+                    <= (ANIMATION_CELLS * FRAMES_PER_CELL)); i++) {
+            UtilityFunctions.UpdateAnimations();
+            DrawScreen();
+        }
+        
+    }
+
+## AIHardPlayer.cs
+
+    public Location Source {
+            get {
+                return _Source;
+            }
+        }
+...
+
+  internal Target(Location shootat, Location source) {
+            _ShotAt = shootat;
+            _Source = source;
+        }
+...
+
+public bool SameColumn {
+            get {
+                return;
+            }
+        }
+
+..
+
+ private AIStates _CurrentState = AIStates.Searching;
+    
+    private Stack<Target> _Targets = new Stack<Target>();
+    
+    private List<Target> _LastHit = new List<Target>();
+    
+    private Target _CurrentTarget;
+    
+    public AIHardPlayer(BattleShipsGame game) : 
+            base(game) {
+    }
+
+..
 
